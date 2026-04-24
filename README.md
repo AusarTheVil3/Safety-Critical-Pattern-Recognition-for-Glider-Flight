@@ -45,21 +45,14 @@ Evaluation is based on **macro-F1 score** due to class imbalance.
 ---
 
 ## How to Run
-
-### Convert IGC to CSV (R)
-
-setwd("~/Downloads/GL_Proj")  
-source("igc_to_csv.R")
-
-### Run pipeline
-
-python3 main.py
+1. Make sure /data_csv is in the same directory as main.py
+2. run 'python3 main.py'
 
 ---
 
 ## Outputs
 
-Saved in `outputs/`:
+Saved in `outputs/presentation_plots`:
 - Model performance
 - Confusion matrix
 - Per-class metrics
@@ -83,7 +76,8 @@ Gradient Boosting performed best and generalized well to real flight data.
 
 ---
 
-## Author
+## Authors
 
-Joshua Krug  
-Florida State University – M.S. Cybersecurity
+Joshua Krug
+Joeseph Maroney
+Florida State University
